@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">    
+    <title>Kanban Board</title>
+</head>
+<body>
+    <header>
+        <h1>Kanban Board</h1>
+        <form>
+            <input type="text" placeholder="Task Title">
+            <select dropdown>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <button>Submit</button>
+        </form>
+    </header>
+    <main class="board">
+        <section class="column">
+            <h2>To Do<span>(3)</span></h2>
+            <article class="task-card">
+                <span>Due: Dec 8</span>
+                <h3>Build HTML Structure</h3>
+                <span class="priority priority-medium">Medium</span>
+            </article>
+            <article class="task-card">
+                <span>Due: Dec 8</span>
+                <h3>Build CSS Styles</h3>
+                <span class="priority priority-high">High</span>
+            </article>
+            <article class="task-card">
+                <span>Due: Dec 8</span>
+                <h3>Implement JavaScript Functionality</h3>
+                <span class="priority priority-low">Low</span>
+            </article>
+        </section>
+        <section class="column">
+            <h2>In progress<span>(2)</span></h2>
+            <article class="task-card">
+                <span>Due: Dec 8</span>
+                <h3>Build HTML Structure</h3>
+                <span class="priority priority-medium">Medium</span>
+            </article>
+            <article class="task-card">
+                <span>Due: Dec 8</span>
+                <h3>Build CSS Styles</h3>
+                <span class="priority priority-high">High</span>
+            </article>
+        </section>
+         <section class="column">
+            <h2>Done<span>(1)</span></h2>
+            <article class="task-card">
+                <span>Due: Dec 8</span>
+                <h3>Build HTML Structure</h3>
+                <span class="priority priority-medium">Medium</span>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
