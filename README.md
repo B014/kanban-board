@@ -23,7 +23,8 @@ git clone <my-repository-url>
 Use code with caution.
 2. Open index.html directly in any web browser (or run via VS Code Live Server).
 
-Next Steps (Week 2)
-
-• Connect the Add Task form to dynamically create and append new task cards.
-• Add drag-and-drop or status-switching functionality across columns and update task counts automatically.
+## Week 2: Interactive Kanban Logic (JavaScript)
+- **Single Source of Truth:** Stored all tasks in a JavaScript array of objects (`id`, `title`, `priority`, `status`).
+- **Dynamic Rendering:** Built a `render()` function to clear columns, generate task cards, and auto-update column task counts.
+- **Add Tasks:** Added form validation to reject empty titles and append new tasks directly to the **To Do** column without page reload.
+- **Move & Delete Tasks:** Used event delegation with `data-id` attributes to move cards left/right across columns and delete tasks with confirmation.
