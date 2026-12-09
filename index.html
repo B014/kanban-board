@@ -9,9 +9,9 @@
 <body>
     <header>
         <h1>Kanban Board</h1>
-        <form>
-            <input type="text" placeholder="Task Title">
-            <select dropdown>
+        <form id="task-form"> 
+            <input type="text" id="task-title" placeholder="Task Title">
+            <select id="task-priority">
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
@@ -20,45 +20,19 @@
         </form>
     </header>
     <main class="board">
-        <section class="column">
+        <section class="column" data-status="todo">
             <h2>To Do<span>(3)</span></h2>
-            <article class="task-card">
-                <span>Due: Dec 8</span>
-                <h3>Build HTML Structure</h3>
-                <span class="priority priority-medium">Medium</span>
-            </article>
-            <article class="task-card">
-                <span>Due: Dec 8</span>
-                <h3>Build CSS Styles</h3>
-                <span class="priority priority-high">High</span>
-            </article>
-            <article class="task-card">
-                <span>Due: Dec 8</span>
-                <h3>Implement JavaScript Functionality</h3>
-                <span class="priority priority-low">Low</span>
-            </article>
+            <div class="task-list"></div>
         </section>
-        <section class="column">
-            <h2>In progress<span>(2)</span></h2>
-            <article class="task-card">
-                <span>Due: Dec 8</span>
-                <h3>Build HTML Structure</h3>
-                <span class="priority priority-medium">Medium</span>
-            </article>
-            <article class="task-card">
-                <span>Due: Dec 8</span>
-                <h3>Build CSS Styles</h3>
-                <span class="priority priority-high">High</span>
-            </article>
+        <section class="column" data-status="doing">
+            <h2>In Progress<span>(2)</span></h2>
+            <div class="task-list"></div>
         </section>
-         <section class="column">
+         <section class="column" data-status="done">
             <h2>Done<span>(1)</span></h2>
-            <article class="task-card">
-                <span>Due: Dec 8</span>
-                <h3>Build HTML Structure</h3>
-                <span class="priority priority-medium">Medium</span>
-            </article>
+            <div class="task-list"></div>
         </section>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>
